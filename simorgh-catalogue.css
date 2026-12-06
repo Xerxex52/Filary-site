@@ -1,0 +1,19 @@
+/* Simorgh Apps catalogue invitation */
+.simorgh-invite{box-sizing:border-box;display:block;width:min(1080px,calc(100% - 32px));margin:28px auto;padding:0;scroll-margin-block:22px;font-family:system-ui,-apple-system,sans-serif}
+.simorgh-invite .simorgh-link{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:22px clamp(18px,3vw,34px);background:#192d27;color:#f4f7ed;border:1px solid #536a58;border-radius:16px;text-decoration:none;text-align:start;box-shadow:none}
+.simorgh-link:focus-visible{outline:3px solid #b1c862;outline-offset:3px}
+.simorgh-link:hover .simorgh-cta{text-decoration:underline;text-underline-offset:3px}
+.simorgh-copy{display:grid;gap:5px;max-width:66ch}
+.simorgh-copy .simorgh-name{color:#c6dfa0;font:650 .83rem/1.35 system-ui,sans-serif}
+.simorgh-copy strong{color:#f4f7ed;font:650 clamp(1.12rem,2.1vw,1.52rem)/1.22 system-ui,sans-serif;letter-spacing:-.02em}
+.simorgh-copy .simorgh-blurb{color:#d6e0d4;font:400 1rem/1.48 system-ui,sans-serif}
+.simorgh-cta{flex:none;padding:10px 15px;border-radius:7px;background:#d4f18e;color:#172623;font:650 .94rem/1.35 system-ui,sans-serif}
+.simorgh-icons{display:flex;flex:none;align-items:center;isolation:isolate;padding:4px}
+.simorgh-icons img{display:block;width:52px;height:52px;max-width:none;object-fit:cover;border-radius:12px;box-shadow:0 2px 6px #0005}
+.simorgh-icons img+img{margin-inline-start:-12px;transform:translateY(7px)}
+@media(max-width:850px){.simorgh-invite .simorgh-link{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px}.simorgh-copy{grid-column:2}.simorgh-icons{grid-row:1/3}.simorgh-cta{grid-column:2;justify-self:start}}
+@media(max-width:540px){.simorgh-invite .simorgh-link{grid-template-columns:1fr;padding:18px}.simorgh-icons{display:none}.simorgh-copy,.simorgh-cta{grid-column:1}.simorgh-cta{white-space:normal}}
+
+.simorgh-invite a[data-simorgh-lang]{display:none}
+html:lang(fr) .simorgh-invite a[data-simorgh-lang="fr"],html:lang(en) .simorgh-invite a[data-simorgh-lang="en"],html:lang(de) .simorgh-invite a[data-simorgh-lang="de"],html:lang(es) .simorgh-invite a[data-simorgh-lang="es"]{display:flex}
+@media(max-width:850px){html:lang(fr) .simorgh-invite a[data-simorgh-lang="fr"],html:lang(en) .simorgh-invite a[data-simorgh-lang="en"],html:lang(de) .simorgh-invite a[data-simorgh-lang="de"],html:lang(es) .simorgh-invite a[data-simorgh-lang="es"]{display:grid}}
